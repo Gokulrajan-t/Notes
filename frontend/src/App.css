@@ -1,0 +1,88 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.container {
+  width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+textarea {
+  height: 80px;
+  resize: none;
+}
+
+button {
+  padding: 8px 14px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Add button */
+.add-btn {
+  background-color: #2ada53;
+  color: white;
+}
+
+/* Update button */
+.update-btn {
+  background-color: #0e4c8f;
+  color: white;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: rgb(25, 221, 195);
+  color: rgb(202, 25, 25);
+}
+
+
+/* Edit button */
+.edit-btn {
+  background-color: orange;
+  color: white;
+}
+
+.note-card {
+  background:darkgray;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.15);
+}
+
+.note-card h3 {
+  margin: 0;
+}
+
+.note-card p {
+  margin: 5px 0 10px;
+}
